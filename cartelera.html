@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cartelera de Cinemas Pancho con las películas en sala esta semana en Bogotá.">
+  <meta name="theme-color" content="#071018">
+  <title>Cartelera · Cinemas Pancho</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="orb orb-cyan" aria-hidden="true"></div>
+  <div class="orb orb-orange" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="8" width="44" height="32" rx="8" fill="#27BBF5"/>
+        <circle cx="10" cy="24" r="3.2" fill="#071018"/>
+        <circle cx="38" cy="24" r="3.2" fill="#071018"/>
+        <path d="M20 16.5l13 7.5-13 7.5z" fill="#F56127"/>
+      </svg>
+        <span class="brand-name">Cinemas <strong>Pancho</strong></span>
+      </a>
+      <input class="nav-check" id="nav-toggle" type="checkbox">
+      <label class="burger" for="nav-toggle">
+        <span class="visually-hidden">Abrir menú</span>
+        <span class="burger-lines" aria-hidden="true"></span>
+      </label>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="cartelera.html" class="is-current">Cartelera</a>
+        <a href="index.html#salas">Salas</a>
+        <a href="index.html#proximamente">Pronto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="page-hero wrap">
+      <p class="kicker"><i aria-hidden="true"></i> Esta semana</p>
+      <h1>Cartelera <span class="gradient-text">Pancho</span></h1>
+      <p>14 películas en sala y 2 en preventa. Filtra por género y entra a la ficha.</p>
+    </section>
+    <section class="billboard wrap">
+      <div class="filters pills">
+        <label><input type="radio" name="genero" id="g-todos" checked>Todos</label>
+        <label><input type="radio" name="genero" id="g-accion">Acción</label>
+        <label><input type="radio" name="genero" id="g-animacion">Animación</label>
+        <label><input type="radio" name="genero" id="g-drama">Drama</label>
+        <label><input type="radio" name="genero" id="g-suspenso">Suspenso</label>
+        <label><input type="radio" name="genero" id="g-fantasia">Fantasía</label>
+        <label><input type="radio" name="genero" id="g-documental">Documental</label>
+      </div>
+      <div class="poster-grid">
+        <a class="poster-card genero-accion" href="peliculas/juegos-del-hambre.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/juegos-del-hambre.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Los Juegos del Hambre: Amanecer en la Cosecha</span>
+          <span class="poster-sub">Acción · 2 h 38 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-accion" href="peliculas/cliff-booth.html">
+        <span class="sticker sticker-hot">Hoy</span>
+        <span class="poster-shot"><img src="images/posters/cliff-booth.png" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Las Nuevas Desventuras de Cliff Booth</span>
+          <span class="poster-sub">Acción · 2 h 22 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-fantasia" href="peliculas/ebenezer.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/ebenezer.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Ebenezer</span>
+          <span class="poster-sub">Fantasía · 1 h 55 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-animacion" href="peliculas/gato-con-sombrero.html">
+        <span class="sticker sticker-quiet">En sala</span>
+        <span class="poster-shot"><img src="images/posters/gato-con-sombrero.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">El Gato con Sombrero</span>
+          <span class="poster-sub">Animación · 1 h 31 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-drama" href="peliculas/minotauro.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/minotauro.png" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Minotauro</span>
+          <span class="poster-sub">Drama · 2 h 20 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-drama" href="peliculas/calle-malaga.html">
+        <span class="sticker sticker-quiet">En sala</span>
+        <span class="poster-shot"><img src="images/posters/calle-malaga.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Calle Málaga</span>
+          <span class="poster-sub">Comedia · 1 h 56 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-suspenso" href="peliculas/caballo-salvaje.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/caballo-salvaje.png" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Caballo Salvaje Nueve</span>
+          <span class="poster-sub">Crimen · 1 h 58 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-drama" href="peliculas/yo-soy-rocky.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/yo-soy-rocky.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Yo Soy Rocky</span>
+          <span class="poster-sub">Drama · 2 h 8 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-animacion" href="peliculas/wildwood.html">
+        <span class="sticker sticker-quiet">En sala</span>
+        <span class="poster-shot"><img src="images/posters/wildwood.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Wildwood</span>
+          <span class="poster-sub">Animación · 2 h 12 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-drama" href="peliculas/babystar.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/babystar.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Babystar</span>
+          <span class="poster-sub">Drama · 1 h 38 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-animacion" href="peliculas/shaun.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="images/posters/shaun.png" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Shaun, el cordero: El monstruo de Mossy Bottom</span>
+          <span class="poster-sub">Animación · 1 h 20 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-suspenso" href="peliculas/corazon-de-la-bestia.html">
+        <span class="sticker sticker-quiet">En sala</span>
+        <span class="poster-shot"><img src="images/posters/corazon-de-la-bestia.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">El Corazón de la Bestia</span>
+          <span class="poster-sub">Suspenso · 1 h 41 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-documental" href="peliculas/limpiar-una-casa.html">
+        <span class="sticker sticker-hot">Hoy</span>
+        <span class="poster-shot"><img src="images/posters/limpiar-una-casa.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Cómo limpiar una casa en 10 pasos fáciles</span>
+          <span class="poster-sub">Documental · 1 h 20 min</span>
+        </span>
+      </a>
+        <a class="poster-card genero-suspenso" href="peliculas/el-bulo.html">
+        <span class="sticker sticker-hot">Hoy</span>
+        <span class="poster-shot"><img src="images/posters/el-bulo.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">El Bulo</span>
+          <span class="poster-sub">Suspenso · 1 h 29 min</span>
+        </span>
+      </a>
+      </div>
+    </section>
+    <section class="section wrap" id="proximamente">
+      <div class="section-head">
+        <div>
+          <h2>Preventa</h2>
+          <p>Todavía no estrenan, pero el puesto ya se puede apartar.</p>
+        </div>
+      </div>
+      <div class="soon-grid">
+        <a class="soon-card" href="peliculas/avengers.html">
+        <img src="images/posters/avengers.jpg" alt="" width="480" height="670" loading="lazy">
+        <div>
+          <span class="pill-tag">Preventa</span>
+          <h3>Avengers: Doomsday</h3>
+          <p>En Avengers: Doomsday, queridos héroes de tres universos distintos se verán en un mortal curso de colisión y enfrentarán una amenaza existencial como ninguna que hayan enfrentado antes.</p>
+          <span class="poster-sub">Acción · Fantasía · Aventura · 2 h 31 min</span>
+        </div>
+      </a>
+        <a class="soon-card" href="peliculas/dune.html">
+        <img src="images/posters/dune.jpg" alt="" width="480" height="670" loading="lazy">
+        <div>
+          <span class="pill-tag">Preventa</span>
+          <h3>Dune: Parte 3</h3>
+          <p>Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas. Tercera parte de Dune.</p>
+          <span class="poster-sub">Acción · Aventura · Ciencia ficción · 2 h 46 min</span>
+        </div>
+      </a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="8" width="44" height="32" rx="8" fill="#27BBF5"/>
+        <circle cx="10" cy="24" r="3.2" fill="#071018"/>
+        <circle cx="38" cy="24" r="3.2" fill="#071018"/>
+        <path d="M20 16.5l13 7.5-13 7.5z" fill="#F56127"/>
+      </svg>
+        <span class="brand-name">Cinemas <strong>Pancho</strong></span>
+      </a>
+      <p>Fichas, sinopsis y pósteres tomados de la cartelera pública de Cine Colombia (Bogotá, 26 de noviembre de 2026). Cinemas Pancho es un proyecto independiente: esta reserva es una demo y no cobra ni guarda datos.</p>
+      <p class="copy">© 2026 Cinemas Pancho · Bogotá</p>
+    </div>
+  </footer>
+</body>
+</html>

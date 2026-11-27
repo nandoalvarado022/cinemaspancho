@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, ">
+  <meta name="theme-color" content="#071018">
+  <title>Ebenezer · Cinemas Pancho</title>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="orb orb-cyan" aria-hidden="true"></div>
+  <div class="orb orb-orange" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="8" width="44" height="32" rx="8" fill="#27BBF5"/>
+        <circle cx="10" cy="24" r="3.2" fill="#071018"/>
+        <circle cx="38" cy="24" r="3.2" fill="#071018"/>
+        <path d="M20 16.5l13 7.5-13 7.5z" fill="#F56127"/>
+      </svg>
+        <span class="brand-name">Cinemas <strong>Pancho</strong></span>
+      </a>
+      <input class="nav-check" id="nav-toggle" type="checkbox">
+      <label class="burger" for="nav-toggle">
+        <span class="visually-hidden">Abrir menú</span>
+        <span class="burger-lines" aria-hidden="true"></span>
+      </label>
+      <nav class="nav" aria-label="Principal">
+        <a href="../index.html">Inicio</a>
+        <a href="../cartelera.html">Cartelera</a>
+        <a href="../index.html#salas">Salas</a>
+        <a href="../index.html#proximamente">Pronto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <article class="wrap detail">
+      <p class="crumbs"><a href="../cartelera.html">Cartelera</a> / Ebenezer</p>
+      <div class="detail-hero">
+        <div class="poster-frame">
+          <img src="../images/posters/ebenezer.jpg" alt="Póster de Ebenezer" width="480" height="670">
+        </div>
+        <div>
+          
+          <h1>Ebenezer</h1>
+          <div class="chips">
+            <span class="chip chip-hot">+7 · Mayores de 7</span>
+            <span class="chip">Fantasía</span>
+            <span class="chip">1 h 55 min</span>
+            <span class="chip">Estreno 12 nov 2026</span>
+          </div>
+          <p class="cast"><strong>Dirección.</strong> Ti West</p>
+          <p class="cast"><strong>Reparto.</strong> Arthur Conti, Johnny Depp, Rupert Grint, Ian McKellen, Tramell Tillman, Sam Claflin, Andrea Riseborough, Daisy Ridley, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy</p>
+        </div>
+      </div>
+      <section class="synopsis">
+        <h2>Sinopsis</h2>
+        <p>Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención.</p>
+      </section>
+      <section class="reserva" id="reserva">
+        <div class="confirm" id="reservado">
+          <p><strong>Puesto apartado.</strong> Pasa por la taquilla de la sala que elegiste y di tu nombre. Esta demo no cobra ni guarda tus datos.</p>
+          <p><a href="ebenezer.html">Elegir otro puesto</a></p>
+        </div>
+        <h2>Aparta tu puesto</h2>
+        <p class="hint">Elige sala, día y butaca. Es una reserva visual: no hay cobro.</p>
+        <form class="reserva-grid" method="get" action="#reservado">
+          <div>
+            <label class="field">Tu nombre
+              <input type="text" name="nombre" maxlength="40" autocomplete="name" required placeholder="Como te llamamos en taquilla">
+            </label>
+            <fieldset>
+              <legend>Fecha</legend>
+              <div class="pills"><label><input type="radio" name="fecha" id="ebenezer-jue-26" value="Jue 26 nov" checked>Jue 26 nov</label><label><input type="radio" name="fecha" id="ebenezer-vie-27" value="Vie 27 nov">Vie 27 nov</label><label><input type="radio" name="fecha" id="ebenezer-sab-28" value="Sáb 28 nov">Sáb 28 nov</label><label><input type="radio" name="fecha" id="ebenezer-dom-29" value="Dom 29 nov">Dom 29 nov</label></div>
+            </fieldset>
+            <fieldset>
+              <legend>Sala y horario</legend>
+              <p class="sala-name">Pancho Centro</p><div class="pills"><label><input type="radio" name="horario" id="ebenezer-0-3:15pm" value="Pancho Centro · 3:15 p. m." checked>3:15 p. m.</label><label><input type="radio" name="horario" id="ebenezer-0-5:50pm" value="Pancho Centro · 5:50 p. m.">5:50 p. m.</label><label><input type="radio" name="horario" id="ebenezer-0-8:10pm" value="Pancho Centro · 8:10 p. m.">8:10 p. m.</label><label><input type="radio" name="horario" id="ebenezer-0-10:25pm" value="Pancho Centro · 10:25 p. m.">10:25 p. m.</label></div>
+            <p class="sala-name">Pancho Norte</p><div class="pills"><label><input type="radio" name="horario" id="ebenezer-1-2:10pm" value="Pancho Norte · 2:10 p. m.">2:10 p. m.</label><label><input type="radio" name="horario" id="ebenezer-1-4:40pm" value="Pancho Norte · 4:40 p. m.">4:40 p. m.</label><label><input type="radio" name="horario" id="ebenezer-1-7:20pm" value="Pancho Norte · 7:20 p. m.">7:20 p. m.</label><label><input type="radio" name="horario" id="ebenezer-1-9:50pm" value="Pancho Norte · 9:50 p. m.">9:50 p. m.</label></div>
+            <p class="sala-name">Pancho Chapinero</p><div class="pills"><label><input type="radio" name="horario" id="ebenezer-2-1:30pm" value="Pancho Chapinero · 1:30 p. m.">1:30 p. m.</label><label><input type="radio" name="horario" id="ebenezer-2-4:00pm" value="Pancho Chapinero · 4:00 p. m.">4:00 p. m.</label><label><input type="radio" name="horario" id="ebenezer-2-6:45pm" value="Pancho Chapinero · 6:45 p. m.">6:45 p. m.</label><label><input type="radio" name="horario" id="ebenezer-2-9:15pm" value="Pancho Chapinero · 9:15 p. m.">9:15 p. m.</label></div>
+            </fieldset>
+            <button class="btn" type="submit">Apartar este puesto</button>
+          </div>
+          <fieldset>
+            <legend>Elige tu puesto</legend>
+            <div class="screen" aria-hidden="true"></div>
+            <div class="seat-grid">
+              <span class="seat-taken">A1</span>
+              <label><input type="radio" name="puesto" id="ebenezer-A2" value="A2" checked>A2</label>
+              <label><input type="radio" name="puesto" id="ebenezer-A3" value="A3">A3</label>
+              <label><input type="radio" name="puesto" id="ebenezer-A4" value="A4">A4</label>
+              <span class="seat-taken">A5</span>
+              <label><input type="radio" name="puesto" id="ebenezer-A6" value="A6">A6</label>
+              <label><input type="radio" name="puesto" id="ebenezer-A7" value="A7">A7</label>
+              <label><input type="radio" name="puesto" id="ebenezer-A8" value="A8">A8</label>
+              <label><input type="radio" name="puesto" id="ebenezer-B1" value="B1">B1</label>
+              <label><input type="radio" name="puesto" id="ebenezer-B2" value="B2">B2</label>
+              <label><input type="radio" name="puesto" id="ebenezer-B3" value="B3">B3</label>
+              <span class="seat-taken">B4</span>
+              <label><input type="radio" name="puesto" id="ebenezer-B5" value="B5">B5</label>
+              <label><input type="radio" name="puesto" id="ebenezer-B6" value="B6">B6</label>
+              <label><input type="radio" name="puesto" id="ebenezer-B7" value="B7">B7</label>
+              <label><input type="radio" name="puesto" id="ebenezer-B8" value="B8">B8</label>
+              <label><input type="radio" name="puesto" id="ebenezer-C1" value="C1">C1</label>
+              <label><input type="radio" name="puesto" id="ebenezer-C2" value="C2">C2</label>
+              <label><input type="radio" name="puesto" id="ebenezer-C3" value="C3">C3</label>
+              <label><input type="radio" name="puesto" id="ebenezer-C4" value="C4">C4</label>
+              <label><input type="radio" name="puesto" id="ebenezer-C5" value="C5">C5</label>
+              <label><input type="radio" name="puesto" id="ebenezer-C6" value="C6">C6</label>
+              <span class="seat-taken">C7</span>
+              <label><input type="radio" name="puesto" id="ebenezer-C8" value="C8">C8</label>
+              <label><input type="radio" name="puesto" id="ebenezer-D1" value="D1">D1</label>
+              <span class="seat-taken">D2</span>
+              <label><input type="radio" name="puesto" id="ebenezer-D3" value="D3">D3</label>
+              <label><input type="radio" name="puesto" id="ebenezer-D4" value="D4">D4</label>
+              <label><input type="radio" name="puesto" id="ebenezer-D5" value="D5">D5</label>
+              <label><input type="radio" name="puesto" id="ebenezer-D6" value="D6">D6</label>
+              <label><input type="radio" name="puesto" id="ebenezer-D7" value="D7">D7</label>
+              <label><input type="radio" name="puesto" id="ebenezer-D8" value="D8">D8</label>
+            </div>
+            <p class="legend">
+              <span><i class="swatch swatch-free"></i>Libre</span>
+              <span><i class="swatch swatch-mine"></i>Tu puesto</span>
+              <span><i class="swatch swatch-taken"></i>Ocupado</span>
+            </p>
+          </fieldset>
+        </form>
+      </section>
+      <section class="related">
+        <div class="section-head">
+          <h2>También <span class="gradient-text">hoy</span></h2>
+        </div>
+        <div class="poster-grid">
+          <a class="poster-card genero-animacion" href="../peliculas/gato-con-sombrero.html">
+        <span class="sticker sticker-quiet">En sala</span>
+        <span class="poster-shot"><img src="../images/posters/gato-con-sombrero.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">El Gato con Sombrero</span>
+          <span class="poster-sub">Animación · 1 h 31 min</span>
+        </span>
+      </a><a class="poster-card genero-drama" href="../peliculas/minotauro.html">
+        <span class="sticker sticker-cyan">Estreno</span>
+        <span class="poster-shot"><img src="../images/posters/minotauro.png" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Minotauro</span>
+          <span class="poster-sub">Drama · 2 h 20 min</span>
+        </span>
+      </a><a class="poster-card genero-drama" href="../peliculas/calle-malaga.html">
+        <span class="sticker sticker-quiet">En sala</span>
+        <span class="poster-shot"><img src="../images/posters/calle-malaga.jpg" alt="" width="480" height="670" loading="lazy"></span>
+        <span class="poster-body">
+          <span class="poster-title">Calle Málaga</span>
+          <span class="poster-sub">Comedia · 1 h 56 min</span>
+        </span>
+      </a>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../index.html">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="8" width="44" height="32" rx="8" fill="#27BBF5"/>
+        <circle cx="10" cy="24" r="3.2" fill="#071018"/>
+        <circle cx="38" cy="24" r="3.2" fill="#071018"/>
+        <path d="M20 16.5l13 7.5-13 7.5z" fill="#F56127"/>
+      </svg>
+        <span class="brand-name">Cinemas <strong>Pancho</strong></span>
+      </a>
+      <p>Fichas, sinopsis y pósteres tomados de la cartelera pública de Cine Colombia (Bogotá, 26 de noviembre de 2026). Cinemas Pancho es un proyecto independiente: esta reserva es una demo y no cobra ni guarda datos.</p>
+      <p class="copy">© 2026 Cinemas Pancho · Bogotá</p>
+    </div>
+  </footer>
+</body>
+</html>
