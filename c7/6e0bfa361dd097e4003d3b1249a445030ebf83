@@ -1,0 +1,59 @@
+cartelera.html
+  s_804fbe8aa4e994::t_eb18c24ea4622f 1-219
+peliculas/avengers.html
+  s_804fbe8aa4e994::t_06ffbd809562cd 1-183
+peliculas/babystar.html
+  s_804fbe8aa4e994::t_dddb6bee73995c 1-183
+peliculas/caballo-salvaje.html
+  s_804fbe8aa4e994::t_6a8c09e2c5bb9b 1-183
+peliculas/calle-malaga.html
+  s_804fbe8aa4e994::t_18acee4b593dae 1-183
+peliculas/cliff-booth.html
+  s_804fbe8aa4e994::t_c21663ad3d7712 1-183
+peliculas/corazon-de-la-bestia.html
+  s_804fbe8aa4e994::t_6d369c607c0d89 1-183
+peliculas/dune.html
+  s_804fbe8aa4e994::t_a4dc4c01f76666 1-183
+peliculas/ebenezer.html
+  s_804fbe8aa4e994::t_90c5bec9ab4928 1-183
+peliculas/el-bulo.html
+  s_804fbe8aa4e994::t_bfb168f86a43b0 1-183
+peliculas/gato-con-sombrero.html
+  s_804fbe8aa4e994::t_1331515f307e1d 1-183
+peliculas/juegos-del-hambre.html
+  s_804fbe8aa4e994::t_687433971f1bf0 1-183
+peliculas/limpiar-una-casa.html
+  s_804fbe8aa4e994::t_61ece4a329e952 1-183
+peliculas/minotauro.html
+  s_804fbe8aa4e994::t_ca2c4b52666994 1-183
+peliculas/shaun.html
+  s_804fbe8aa4e994::t_2da26a5536dc82 1-183
+peliculas/wildwood.html
+  s_804fbe8aa4e994::t_ab4a18d7965795 1-183
+peliculas/yo-soy-rocky.html
+  s_804fbe8aa4e994::t_02da92a970bd3d 1-183
+.gitignore
+  s_804fbe8aa4e994::t_e0e2a896a0931d 1-2
+css/styles.css
+  s_804fbe8aa4e994::t_c027fdd5ffbc09 1-1153
+images/favicon.svg
+  s_804fbe8aa4e994::t_dbbda7b04a444a 1-7
+index.html
+  s_804fbe8aa4e994::t_01085dc0870daa 1-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c76e0bfa361dd097e4003d3b1249a445030ebf83",
+  "prompts": {},
+  "sessions": {
+    "s_804fbe8aa4e994": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9b74b1f3-1fcf-4d20-8ed5-9377f0fbf3e9",
+        "model": "grok-4.7"
+      },
+      "human_author": "Nando (Hernando Alvarado) <nandoalvarado022@gmail.com>"
+    }
+  }
+}
